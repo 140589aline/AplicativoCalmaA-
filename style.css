@@ -1,0 +1,115 @@
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #aad3d8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #2E86C1;
+  margin: 0;
+}
+
+.slogan {
+  color: #5D6D7E;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.forgot {
+  display: block;
+  margin-bottom: 15px;
+  color: #3498DB;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #2E86C1;
+  color: white;
+}
+
+.secondary {
+  background-color: white;
+  color: #2E86C1;
+  border: 2px solid #2E86C1;
+}
+
+.google {
+  background-color: #DB4437;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.google-icon {
+  width: 20px;
+  margin-right: 10px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .input-group input {
+    font-size: 14px;
+  }
+}
+
+
